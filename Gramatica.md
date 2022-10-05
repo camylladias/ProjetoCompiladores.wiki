@@ -1,3 +1,5 @@
+### nao finalizado:
+
 prog -> ’programa’ declara bloco ’fimprog’. <br>
 declara -> (inteiro | decimal|booleano) Id (, Id)*. <br>
 bloco ->  (cmd)+ <br>
