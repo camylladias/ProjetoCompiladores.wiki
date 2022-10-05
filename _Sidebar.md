@@ -1,6 +1,6 @@
 **Linguagem Eva**
 
-* [Home](https://github.com/camylladias/CC6252/wiki/Home)<br>
+* [Home](https://github.com/camylladias/ProjetoCompiladores/wiki/Home)<br>
 
 **Especificações**
-* [Gramatica](https://github.com/camylladias/CC6252/wiki/Gramatica)
+* [Gramatica](https://github.com/camylladias/ProjetoCompiladores/wiki/Gramatica)
