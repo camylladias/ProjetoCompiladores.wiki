@@ -1,5 +1,3 @@
-Welcome to the ProjetoCompiladores wiki!
-
 |Integrantes|RA|
 |:-|-|
 Camylla Dias| 22.217.005-2|
