@@ -19,6 +19,7 @@ _O passo a passo a seguir mostra a criação de nós e relacionamentos entre pro
 5. Crie nó _Pessoa_: `CREATE (Professora:Pessoa {nome:'Professora'})` `CREATE (Aluna:Pessoa {nome:'Aluna'})`
 
 6. Verifique nomes de Pessoa: `MATCH (p:Pessoa) return p.nome`
+CREATE (BancoDeDados:Disciplina {nome_disc:'Banco de Dados'})
 
 7. Crie nó _Disciplina_: `CREATE (BancoDeDados:Disciplina {nome_disc:'Banco de Dados'})`
 
